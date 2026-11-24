@@ -1,8 +1,8 @@
-﻿# cerebro-integra
+# cerebro-integra
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-**Kit de integraÃ§Ã£o do segundo cÃ©rebro.** Liga uma pasta de Markdown criada pelo [astra-2cerebro](https://github.com/inematds/astra-2cerebro) aos sistemas que vocÃª jÃ¡ tem: um bot de Telegram, um site ou app (API HTTP local), bancos e catÃ¡logos (importadores), automaÃ§Ãµes (n8n) e voz.
+**Kit de integraÃ§Ã£o do segundo cÃ©rebro.** Liga uma pasta de Markdown criada pelo [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) aos sistemas que vocÃª jÃ¡ tem: um bot de Telegram, um site ou app (API HTTP local), bancos e catÃ¡logos (importadores), automaÃ§Ãµes (n8n) e voz.
 
 Node.js 20 ou superior. **Zero dependÃªncias npm.** Tudo em portuguÃªs do Brasil.
 
@@ -54,12 +54,12 @@ Sem uma ponte, cada uma dessas integraÃ§Ãµes vira um script improvisado que 
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/cerebro-integra/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## InstalaÃ§Ã£o em 1 minuto
 
 ```bash
-git clone https://github.com/inematds/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/cerebro-integra.git
 cd cerebro-integra
 cp .env.exemplo .env          # edite CEREBRO_DIR apontando para o seu cÃ©rebro
 npm test                      # opcional: confere que tudo funciona aqui
@@ -177,10 +177,10 @@ O que cobrem: nÃºcleo (busca sem acento, leitura com bloqueio de traversal por
 
 ## CrÃ©ditos e licenÃ§a
 
-ConstruÃ­do sobre o [astra-2cerebro](https://github.com/inematds/astra-2cerebro), o kit de segundo cÃ©rebro em Markdown para Claude Code e Codex. Este projeto reaproveita a estrutura de pastas e as convenÃ§Ãµes de arquivo do kit; nada mais.
+ConstruÃ­do sobre o [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro), o kit de segundo cÃ©rebro em Markdown para Claude Code e Codex. Este projeto reaproveita a estrutura de pastas e as convenÃ§Ãµes de arquivo do kit; nada mais.
 
-MIT. Copyright (c) 2026 inematds.
+MIT. Copyright (c) 2026 linnoff88-dev.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe

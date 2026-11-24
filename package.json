@@ -1,7 +1,7 @@
-{
+﻿{
   "name": "cerebro-integra",
   "version": "1.0.0",
-  "description": "Kit de integração do segundo cérebro (astra-2cerebro) com Telegram, API HTTP local, importadores, n8n e voz. Sem dependências.",
+  "description": "Kit de integraÃ§Ã£o do segundo cÃ©rebro (astra-2cerebro) com Telegram, API HTTP local, importadores, n8n e voz. Sem dependÃªncias.",
   "type": "module",
   "private": true,
   "engines": {
@@ -14,9 +14,9 @@
     "exportar-wiki": "node importadores/exportar-wiki.mjs"
   },
   "license": "MIT",
-  "author": "inematds",
+  "author": "linnoff88-dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/inematds/cerebro-integra"
+    "url": "https://github.com/linnoff88-dev/cerebro-integra"
   }
 }
