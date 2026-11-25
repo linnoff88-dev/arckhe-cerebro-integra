@@ -12,7 +12,7 @@ Rotinas ativas e registro de execuções. Criadas por `/rotina`. O `/auditar` us
 
 ## Registro de execuções
 
-Mais recente no topo. Uma linha por execução.
+Mais recente no topo. Uma linha por execuçêo.
 
-| Data e hora | ID | Resultado | Saída produzida | Observação |
+| Data e hora | ID | Resultado | Saída produzida | Observaçêo |
 |---|---|---|---|---|

@@ -10,14 +10,14 @@ CEREBRO_DIR=/meu/cerebro CEREBRO_TOKEN=abc CEREBRO_ESCRITA=1 node api/servidor.m
 
 ## Convenções
 
-- Todas as respostas são `application/json; charset=utf-8`, com `Cache-Control: no-store`.
+- Todas as respostas sêo `application/json; charset=utf-8`, com `Cache-Control: no-store`.
 - Erros têm a forma `{ "erro": "mensagem" }` e o status HTTP apropriado.
 - Com `CEREBRO_TOKEN` definido, toda rota **exceto `/saude`** exige `Authorization: Bearer <token>`. Sem ele: `401`.
 - `POST` exige `CEREBRO_ESCRITA=1`. Sem: `403`. Corpo JSON até 1 MB; inválido: `400`. Sucesso: `201`.
-- `OPTIONS` só responde `204` com `CEREBRO_CORS`; senão `403`.
-- Caminhos são sempre relativos à raiz do cérebro, com barra normal.
+- `OPTIONS` só responde `204` com `CEREBRO_CORS`; senêo `403`.
+- Caminhos sêo sempre relativos à raiz do cérebro, com barra normal.
 
-Nos exemplos abaixo, `$T` é o token e a API está na porta padrão.
+Nos exemplos abaixo, `$T` é o token e a API está na porta padrêo.
 
 ---
 
@@ -42,7 +42,7 @@ curl http://127.0.0.1:4650/saude
 
 ## GET /contexto
 
-`contexto/sobre-mim.md`, `contexto/sobre-o-trabalho.md`, `contexto/prioridades.md` (sem frontmatter) e a seção "Mapa de rotas" do manual. Campo ausente vem `null`.
+`contexto/sobre-mim.md`, `contexto/sobre-o-trabalho.md`, `contexto/prioridades.md` (sem frontmatter) e a seçêo "Mapa de rotas" do manual. Campo ausente vem `null`.
 
 ```bash
 curl -H "Authorization: Bearer $T" http://127.0.0.1:4650/contexto
@@ -59,7 +59,7 @@ curl -H "Authorization: Bearer $T" http://127.0.0.1:4650/contexto
 
 ## GET /prioridades
 
-Texto e itens da lista (numerada ou com marcador) que vêm antes de qualquer seção "Não é prioridade".
+Texto e itens da lista (numerada ou com marcador) que vêm antes de qualquer seçêo "Nêo é prioridade".
 
 ```bash
 curl -H "Authorization: Bearer $T" http://127.0.0.1:4650/prioridades
@@ -79,7 +79,7 @@ curl -H "Authorization: Bearer $T" http://127.0.0.1:4650/prioridades
 
 ## GET /buscar?q=&limite=&pasta=
 
-Busca em todos os `.md`/`.txt` do cérebro. Termos sem acento e sem caixa; **todos** os termos precisam aparecer. `limite` padrão 10, máximo 100. `pasta` restringe (ex.: `wiki`, `fontes`).
+Busca em todos os `.md`/`.txt` do cérebro. Termos sem acento e sem caixa; **todos** os termos precisam aparecer. `limite` padrêo 10, máximo 100. `pasta` restringe (ex.: `wiki`, `fontes`).
 
 ```bash
 curl -H "Authorization: Bearer $T" 'http://127.0.0.1:4650/buscar?q=catalogo%20fase%202&limite=2'
@@ -92,7 +92,7 @@ curl -H "Authorization: Bearer $T" 'http://127.0.0.1:4650/buscar?q=catalogo%20fa
   "resultados": [
     {
       "caminho": "fontes/2026-08-18-reuniao-kickoff-fase-2.md",
-      "titulo": "Reunião de kickoff da fase 2",
+      "titulo": "Reuniêo de kickoff da fase 2",
       "pontos": 19,
       "trecho": "fase 2 do Projeto Alfa começa em setembro e cobre o catálogo de produtos. - O catálogo hoje vive em uma planilha com 340 itens"
     },
@@ -125,7 +125,7 @@ curl -H "Authorization: Bearer $T" 'http://127.0.0.1:4650/pagina?caminho=wiki/en
 }
 ```
 
-Erros: `403` para caminho fora do cérebro (`..`, absoluto, symlink) ou extensão não permitida; `404` se não existe.
+Erros: `403` para caminho fora do cérebro (`..`, absoluto, symlink) ou extensêo nêo permitida; `404` se nêo existe.
 
 ## GET /projetos
 
@@ -154,7 +154,7 @@ curl -H "Authorization: Bearer $T" http://127.0.0.1:4650/conexoes
 ```json
 {
   "conexoes": [
-    { "_": "1", "dominio": "Receita / finanças", "ferramenta": "_preenchido por /iniciar_", "mecanismo": "não conectado", "autenticacao": "—", "ultima_leitura_ok": "—" }
+    { "_": "1", "dominio": "Receita / finanças", "ferramenta": "_preenchido por /iniciar_", "mecanismo": "nêo conectado", "autenticacao": "—", "ultima_leitura_ok": "—" }
   ]
 }
 ```
@@ -171,7 +171,7 @@ Rotinas ativas de `rotinas/registro.md`.
 
 ## POST /decisao
 
-Anexa uma entrada em `decisoes/registro.md` no formato do kit. Obrigatórios: `titulo`, `decisao`. Opcionais: `porque`, `alternativas`, `responsavel`, `data` (AAAA-MM-DD; padrão hoje).
+Anexa uma entrada em `decisoes/registro.md` no formato do kit. Obrigatórios: `titulo`, `decisao`. Opcionais: `porque`, `alternativas`, `responsavel`, `data` (AAAA-MM-DD; padrêo hoje).
 
 ```bash
 curl -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
@@ -188,16 +188,16 @@ Gera:
 ```markdown
 ## 2026-09-07: Usar a API local no site
 
-**Decisão:** O site consulta /buscar em vez de ler a planilha.
+**Decisêo:** O site consulta /buscar em vez de ler a planilha.
 
 **Por quê:** Uma fonte só.
 
-**Alternativas consideradas:** não informadas.
+**Alternativas consideradas:** nêo informadas.
 
 **Responsável:** consultor
 ```
 
-Faltando campo: `400 { "erro": "Decisão precisa de \"titulo\" e \"decisao\"." }`.
+Faltando campo: `400 { "erro": "Decisêo precisa de \"titulo\" e \"decisao\"." }`.
 
 ## POST /fonte
 
@@ -206,7 +206,7 @@ Cria `fontes/AAAA-MM-DD-<slug>.md`. Obrigatório: `titulo`. Opcionais: `corpo`, 
 ```bash
 curl -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
   http://127.0.0.1:4650/fonte \
-  -d '{"titulo":"Ligação com fornecedor","corpo":"Prazo de entrega passa para 10 dias.","frontmatter":{"origem":"telefone"}}'
+  -d '{"titulo":"Ligaçêo com fornecedor","corpo":"Prazo de entrega passa para 10 dias.","frontmatter":{"origem":"telefone"}}'
 ```
 
 ```json
@@ -221,7 +221,7 @@ tipo: fonte
 data: 2026-09-07
 origem: telefone
 ---
-# Ligação com fornecedor
+# Ligaçêo com fornecedor
 
 Prazo de entrega passa para 10 dias.
 ```
@@ -230,7 +230,7 @@ Segunda chamada igual: `201 { "ok": true, "criado": false, "caminho": "..." }`.
 
 ## POST /rotina/execucao
 
-Insere uma linha no topo da tabela "Registro de execuções" em `rotinas/registro.md`. Obrigatórios: `id`, `resultado` (`ok`, `falhou` ou texto). Opcionais: `saida`, `observacao`, `dataHora` (padrão agora, `AAAA-MM-DD HH:MM`).
+Insere uma linha no topo da tabela "Registro de execuções" em `rotinas/registro.md`. Obrigatórios: `id`, `resultado` (`ok`, `falhou` ou texto). Opcionais: `saida`, `observacao`, `dataHora` (padrêo agora, `AAAA-MM-DD HH:MM`).
 
 ```bash
 curl -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
@@ -242,7 +242,7 @@ curl -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
 { "ok": true, "caminho": "rotinas/registro.md", "dataHora": "2026-09-07 23:00", "id": "importar-catalogo", "rotinaConhecida": true }
 ```
 
-`rotinaConhecida: false` avisa que o `id` não está na tabela de rotinas ativas (a linha é registrada mesmo assim).
+`rotinaConhecida: false` avisa que o `id` nêo está na tabela de rotinas ativas (a linha é registrada mesmo assim).
 
 ---
 
@@ -254,7 +254,7 @@ curl -X POST -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
 | 401 | token exigido e ausente/incorreto |
 | 403 | escrita desligada; caminho fora do cérebro; CORS desligado em `OPTIONS` |
 | 404 | rota desconhecida (a resposta lista as rotas); página inexistente |
-| 405 | método não suportado |
+| 405 | método nêo suportado |
 | 413 | corpo maior que 1 MB |
 | 500 | erro inesperado (a mensagem vem em `erro`) |
 
@@ -267,4 +267,4 @@ const cabecalhos = { Authorization: `Bearer ${process.env.CEREBRO_TOKEN}` };
 const { resultados } = await fetch(`${API}/buscar?q=${encodeURIComponent('catálogo')}`, { headers: cabecalhos }).then((r) => r.json());
 ```
 
-Uso no navegador exige `CEREBRO_CORS` com a origem do site. Não coloque o token em código que vai ao navegador: chame a API do seu backend.
+Uso no navegador exige `CEREBRO_CORS` com a origem do site. Nêo coloque o token em código que vai ao navegador: chame a API do seu backend.

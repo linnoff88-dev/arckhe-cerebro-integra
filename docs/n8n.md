@@ -1,6 +1,6 @@
 # n8n
 
-`n8n/fluxo-exemplo.json` é um workflow pronto: **webhook → GET /buscar na API do cérebro → resposta JSON**. Serve de molde para qualquer automação que precise consultar o cérebro.
+`n8n/fluxo-exemplo.json` é um workflow pronto: **webhook → GET /buscar na API do cérebro → resposta JSON**. Serve de molde para qualquer automaçêo que precise consultar o cérebro.
 
 ## Importar
 
@@ -30,7 +30,7 @@ Resposta:
   "consulta": "catálogo",
   "total": 3,
   "itens": [
-    { "titulo": "Reunião de kickoff da fase 2", "caminho": "fontes/2026-08-18-reuniao-kickoff-fase-2.md", "trecho": "..." }
+    { "titulo": "Reuniêo de kickoff da fase 2", "caminho": "fontes/2026-08-18-reuniao-kickoff-fase-2.md", "trecho": "..." }
   ]
 }
 ```
@@ -50,9 +50,9 @@ O token vem sempre de `$env`, nunca de um valor colado no workflow. Assim o JSON
 
 **Consultar prioridades antes de agir.** Troque a URL por `{{$env.CEREBRO_API}}/prioridades` e use `$json.itens` em um nó IF para decidir o próximo passo.
 
-**Registrar decisão a partir de um formulário.** Nó HTTP Request com método POST, URL `{{$env.CEREBRO_API}}/decisao`, corpo JSON `{ "titulo": "{{$json.titulo}}", "decisao": "{{$json.decisao}}", "porque": "{{$json.porque}}" }`. A API precisa estar com `CEREBRO_ESCRITA=1`.
+**Registrar decisêo a partir de um formulário.** Nó HTTP Request com método POST, URL `{{$env.CEREBRO_API}}/decisao`, corpo JSON `{ "titulo": "{{$json.titulo}}", "decisao": "{{$json.decisao}}", "porque": "{{$json.porque}}" }`. A API precisa estar com `CEREBRO_ESCRITA=1`.
 
-**Alimentar `fontes/` com e-mails ou formulários.** POST em `/fonte` com `titulo` e `corpo`. A API não duplica se o mesmo título chegar duas vezes no mesmo dia.
+**Alimentar `fontes/` com e-mails ou formulários.** POST em `/fonte` com `titulo` e `corpo`. A API nêo duplica se o mesmo título chegar duas vezes no mesmo dia.
 
 **Rotina noturna com evidência.** Schedule Trigger → Execute Command (`node importadores/importar-json.mjs ...`) → HTTP Request POST `/rotina/execucao` com `{ "id": "importar-catalogo", "resultado": "ok", "saida": "{{$json.stdout}}" }`. Receita completa em [receitas.md](receitas.md).
 
