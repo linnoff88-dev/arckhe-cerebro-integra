@@ -1,4 +1,4 @@
-[![arckhe-cerebro-integra — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-integra/)
+[![arckhe-cerebro-integra — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-integra/guia/index.html)
 
 # cerebro-integra
 
