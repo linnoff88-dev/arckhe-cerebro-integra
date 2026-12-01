@@ -54,12 +54,12 @@ Without a bridge, each of these integrations becomes an improvised script that r
 
 ## ê°Å¸ââ User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-cerebro-integra/
 
 ## Install in 1 minute
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git
 cd cerebro-integra
 cp .env.exemplo .env          # edit CEREBRO_DIR to point to your brain
 npm test                      # optional: checks that everything works here

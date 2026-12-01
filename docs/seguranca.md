@@ -52,4 +52,4 @@ O cérebro guarda quem você é, o que decide, com quem trabalha. Este kit é a 
 
 ## Relatar um problema
 
-Abra uma issue em https://github.com/linnoff88-dev/cerebro-integra sem incluir tokens, caminhos pessoais nem conteúdo do cérebro.
+Abra uma issue em https://github.com/linnoff88-dev/arckhe-cerebro-integra sem incluir tokens, caminhos pessoais nem conteúdo do cérebro.

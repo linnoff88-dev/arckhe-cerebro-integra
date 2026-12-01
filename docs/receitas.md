@@ -278,7 +278,7 @@ crontab -e
 ```
 
 ```cron
-0 23 * * * /home/usuario/cerebro-integra/rotinas/importar-catalogo.sh >> /home/usuario/logs/importar-catalogo.log 2>&1
+0 23 * * * /home/usuario/arckhe-cerebro-integra/rotinas/importar-catalogo.sh >> /home/usuario/logs/importar-catalogo.log 2>&1
 ```
 
 Ou um timer do systemd, ou um nó Schedule no n8n chamando o script por Execute Command.

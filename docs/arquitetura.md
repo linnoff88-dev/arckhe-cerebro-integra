@@ -97,7 +97,7 @@ cron 23h
 ## Estrutura de pastas do repositório
 
 ```
-cerebro-integra/
+arckhe-cerebro-integra/
 ├── lib/            cerebro.mjs (núcleo), importar.mjs (comum aos importadores)
 ├── api/            servidor.mjs
 ├── telegram/       bot.mjs

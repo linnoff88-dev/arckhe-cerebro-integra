@@ -55,12 +55,12 @@ Sin un puente, cada una de estas integraciones se convierte en un script improvi
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cerebro-integra/
 
 ## InstalaciêÂ³n en 1 minuto
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git
 cd cerebro-integra
 cp .env.exemplo .env          # edite CEREBRO_DIR apontando para o seu cêÂ©rebro
 npm test                      # opcional: confere que tudo funciona aqui

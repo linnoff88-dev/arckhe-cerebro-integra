@@ -12,7 +12,7 @@ Nenhum `npm install`: o kit nêÂ£o tem dependêÂªncias.
 ## 1. Clonar
 
 ```bash
-git clone https://github.com/linnoff88-dev/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git
 cd cerebro-integra
 ```
 
@@ -93,7 +93,7 @@ After=network.target
 
 [Service]
 WorkingDirectory=/home/usuario/cerebro-integra
-EnvironmentFile=/home/usuario/cerebro-integra/.env
+EnvironmentFile=/home/usuario/arckhe-cerebro-integra/.env
 ExecStart=/usr/bin/node api/servidor.mjs
 Restart=on-failure
 RestartSec=5
@@ -112,7 +112,7 @@ Wants=network-online.target
 
 [Service]
 WorkingDirectory=/home/usuario/cerebro-integra
-EnvironmentFile=/home/usuario/cerebro-integra/.env
+EnvironmentFile=/home/usuario/arckhe-cerebro-integra/.env
 ExecStart=/usr/bin/node telegram/bot.mjs
 Restart=always
 RestartSec=10
@@ -162,7 +162,7 @@ Se vocêÂª êÂ© um agente (Claude Code, Codex ou similar) instalando est
 
 1. **Localize o cêÂ©rebro.** Procure uma pasta com `AGENTS.md` ou `CLAUDE.md` e a seêÂ§êÂ£o `## Mapa de rotas`. Se nêÂ£o existir, pare e diga ao usuêÂ¡rio que precisa instalar o astra-2cerebro primeiro (https://github.com/linnoff88-dev/astra-2cerebro). NêÂ£o crie um cêÂ©rebro por conta prêÂ³pria.
 2. **Confira o Node.** `node --version` deve ser 20 ou superior. Se nêÂ£o for, informe e pare.
-3. **Clone** em uma pasta irmêÂ£ do cêÂ©rebro (ou em `apps/cerebro-integra` dentro dele): `git clone https://github.com/linnoff88-dev/cerebro-integra.git`.
+3. **Clone** em uma pasta irmêÂ£ do cêÂ©rebro (ou em `apps/cerebro-integra` dentro dele): `git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git`.
 4. **Crie o `.env`** a partir de `.env.exemplo`. Preencha `CEREBRO_DIR` com o caminho absoluto do cêÂ©rebro. Gere `CEREBRO_TOKEN` com `openssl rand -hex 24`. Deixe `CEREBRO_ESCRITA=0` atêÂ© o usuêÂ¡rio pedir escrita. Nunca imprima o conteêÂºdo do `.env` na conversa.
 5. **Rode `npm test`** e confirme `fail 0`. Se falhar, mostre sêÂ³ as linhas de erro, nêÂ£o o log inteiro.
 6. **Suba a API** em segundo plano (`npm run api`) e confirme `GET /saude` respondendo `{"ok": true}`.
