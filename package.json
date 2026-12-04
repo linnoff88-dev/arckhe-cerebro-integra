@@ -1,7 +1,7 @@
 ?{
   "name": "cerebro-integra",
   "version": "1.0.0",
-  "description": "Kit de integraçêo do segundo cérebro (astra-2cerebro) com Telegram, API HTTP local, importadores, n8n e voz. Sem dependências.",
+  "description": "Kit de integração do segundo cérebro (astra-2cerebro) com Telegram, API HTTP local, importadores, n8n e voz. Sem dependências.",
   "type": "module",
   "private": true,
   "engines": {

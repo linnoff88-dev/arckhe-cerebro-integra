@@ -8,7 +8,7 @@ Pré-requisito comum: kit clonado, `.env` com `CEREBRO_DIR` e `CEREBRO_TOKEN`, `
 
 ## Receita 1: meu bot existente passa a responder com o cérebro
 
-**Situaçêo.** Você já tem um bot de Telegram (avisos, alertas, qualquer coisa) em outro código, e quer que ele responda perguntas usando o segundo cérebro sem reescrever nada.
+**Situação.** Você já tem um bot de Telegram (avisos, alertas, qualquer coisa) em outro código, e quer que ele responda perguntas usando o segundo cérebro sem reescrever nada.
 
 **Estratégia.** O bot existente continua dono do chat. Quando chega uma pergunta, ele chama a API local do cérebro e devolve a resposta. O `telegram/bot.mjs` do kit fica de exemplo, ou pode rodar em paralelo em outro bot.
 
@@ -27,7 +27,7 @@ npm run api
 curl http://127.0.0.1:4650/saude    # {"ok":true,...}
 ```
 
-Como serviço: seçêo systemd do [INSTALAR.md](../INSTALAR.md).
+Como serviço: seção systemd do [INSTALAR.md](../INSTALAR.md).
 
 ### Passo 2: no seu bot, um handler que consulta a API
 
@@ -40,7 +40,7 @@ const AUTH = { Authorization: `Bearer ${process.env.CEREBRO_TOKEN}` };
 async function responderComCerebro(pergunta) {
   const r = await fetch(`${API}/buscar?q=${encodeURIComponent(pergunta)}&limite=3`, { headers: AUTH });
   const { resultados } = await r.json();
-  if (!resultados.length) return `Nêo achei nada sobre "${pergunta}".`;
+  if (!resultados.length) return `Não achei nada sobre "${pergunta}".`;
   return resultados.map((x, i) => `${i + 1}. ${x.titulo}\n${x.trecho}`).join('\n\n');
 }
 
@@ -60,13 +60,13 @@ AUTH = {"Authorization": f"Bearer {os.environ['CEREBRO_TOKEN']}"}
 def responder_com_cerebro(pergunta: str) -> str:
     r = requests.get(f"{API}/buscar", params={"q": pergunta, "limite": 3}, headers=AUTH, timeout=5).json()
     if not r["resultados"]:
-        return f'Nêo achei nada sobre "{pergunta}".'
+        return f'Não achei nada sobre "{pergunta}".'
     return "\n\n".join(f"{i+1}. {x['titulo']}\n{x['trecho']}" for i, x in enumerate(r["resultados"]))
 ```
 
 ### Passo 3 (opcional): resposta com IA
 
-Se quiser que o bot responda em prosa, e nêo com trechos, chame o agente na pasta do cérebro:
+Se quiser que o bot responda em prosa, e não com trechos, chame o agente na pasta do cérebro:
 
 ```js
 import { spawn } from 'node:child_process';
@@ -80,18 +80,18 @@ function perguntarAoAgente(pergunta) {
 }
 ```
 
-É exatamente o que `RESPONDER_CMD` faz no bot do kit (`telegram/bot.mjs`, funçêo `responderComComando`), se preferir copiar de lá.
+É exatamente o que `RESPONDER_CMD` faz no bot do kit (`telegram/bot.mjs`, função `responderComComando`), se preferir copiar de lá.
 
 ### Passo 4: prioridades e contexto
 
 Dois atalhos úteis no seu bot: `GET /prioridades` → `itens[]` para um comando `/prioridades`; `GET /contexto` para um `/quem-sou`.
 
-### Passo 5: registrar a conexêo no cérebro
+### Passo 5: registrar a conexão no cérebro
 
-Em `conexoes.md`, linha do domínio "Comunicaçêo":
+Em `conexoes.md`, linha do domínio "Comunicação":
 
 ```
-| 4 | Comunicaçêo | Telegram (meu bot) + cerebro-integra API | script | token no .env | 2026-09-07 |
+| 4 | Comunicação | Telegram (meu bot) + cerebro-integra API | script | token no .env | 2026-09-07 |
 ```
 
 E rode `/vincular referencias/telegram-api.md "quando precisar mandar ou responder pelo bot"` no agente do kit, apontando para um guia curto com o que o handler faz.
@@ -102,9 +102,9 @@ E rode `/vincular referencias/telegram-api.md "quando precisar mandar ou respond
 
 ## Receita 2: meu site consulta o cérebro
 
-**Situaçêo.** Um site (loja, portfólio, base de conhecimento) precisa mostrar conteúdo que vive na wiki do cérebro: fichas de produto, páginas de conceito, uma busca.
+**Situação.** Um site (loja, portfólio, base de conhecimento) precisa mostrar conteúdo que vive na wiki do cérebro: fichas de produto, páginas de conceito, uma busca.
 
-**Estratégia.** Duas variantes. **(A) estática:** exportar a wiki para JSON e publicar junto com o site; zero exposiçêo da API. **(B) dinâmica:** o backend do site consulta a API em tempo real.
+**Estratégia.** Duas variantes. **(A) estática:** exportar a wiki para JSON e publicar junto com o site; zero exposição da API. **(B) dinâmica:** o backend do site consulta a API em tempo real.
 
 ### Variante A: JSON estático (recomendada)
 
@@ -133,7 +133,7 @@ node importadores/exportar-wiki.mjs --saida /caminho/do/site/public/wiki.json
 
 Só publique o que pode ser público. Filtre por `tipo` ou por uma tag antes de gravar o JSON (um `jq` resolve: `jq '.paginas |= map(select(.frontmatter.publico == "sim"))'`).
 
-Automatize: rode o export no build do site, ou toda noite com cron (receita 3 mostra o padrêo de rotina registrada).
+Automatize: rode o export no build do site, ou toda noite com cron (receita 3 mostra o padrão de rotina registrada).
 
 ### Variante B: backend consulta a API
 
@@ -150,17 +150,17 @@ app.get('/api/busca', async (req, res) => {
 });
 ```
 
-`pasta=wiki` garante que só a camada interpretada (e nêo `fontes/`, `contexto/`, `decisoes/`) aparece no site.
+`pasta=wiki` garante que só a camada interpretada (e não `fontes/`, `contexto/`, `decisoes/`) aparece no site.
 
 Para exibir uma página inteira: `GET /pagina?caminho=wiki/entidades/empresa-x.md` e renderize `conteudo` com o conversor de Markdown que o site já usa.
 
-Se o site e a API estêo em máquinas diferentes: túnel SSH (`ssh -L 4650:127.0.0.1:4650 servidor-do-cerebro`) ou proxy com HTTPS. Detalhes em [seguranca.md](seguranca.md).
+Se o site e a API estão em máquinas diferentes: túnel SSH (`ssh -L 4650:127.0.0.1:4650 servidor-do-cerebro`) ou proxy com HTTPS. Detalhes em [seguranca.md](seguranca.md).
 
 ### Registrar no cérebro
 
 `conexoes.md`, domínio "Conhecimento / arquivos": `| 7 | Conhecimento / arquivos | Site (wiki.json exportado) | exportacao | — | 2026-09-07 |`.
 
-E uma decisêo, porque isso muda como a wiki é escrita (o que é público):
+E uma decisão, porque isso muda como a wiki é escrita (o que é público):
 
 ```bash
 curl -X POST -H "Authorization: Bearer $CEREBRO_TOKEN" -H 'Content-Type: application/json' \
@@ -168,7 +168,7 @@ curl -X POST -H "Authorization: Bearer $CEREBRO_TOKEN" -H 'Content-Type: applica
   -d '{"titulo":"Site lê a wiki exportada","decisao":"O site consome wiki.json gerado toda noite; páginas públicas levam publico: sim no frontmatter.","porque":"Evita expor a API e mantém uma fonte só.","alternativas":"API dinâmica com proxy."}'
 ```
 
-(precisa de `CEREBRO_ESCRITA=1` na API; ou escreva a entrada à mêo.)
+(precisa de `CEREBRO_ESCRITA=1` na API; ou escreva a entrada à mão.)
 
 **Resultado.** O site mostra o que está na wiki, atualizado a cada export, sem uma segunda cópia do conteúdo para manter.
 
@@ -176,9 +176,9 @@ curl -X POST -H "Authorization: Bearer $CEREBRO_TOKEN" -H 'Content-Type: applica
 
 ## Receita 3: meu banco alimenta a wiki toda noite, com rotina registrada
 
-**Situaçêo.** Um sistema (loja, CRM, planilha) gera registros que deveriam virar conhecimento no cérebro. Você quer que toda noite os novos registros entrem em `fontes/`, que a execuçêo fique registrada em `rotinas/registro.md` (a evidência que o `/auditar` procura), e que o `/wiki` do kit processe as fontes novas quando você pedir.
+**Situação.** Um sistema (loja, CRM, planilha) gera registros que deveriam virar conhecimento no cérebro. Você quer que toda noite os novos registros entrem em `fontes/`, que a execução fique registrada em `rotinas/registro.md` (a evidência que o `/auditar` procura), e que o `/wiki` do kit processe as fontes novas quando você pedir.
 
-**Estratégia.** Exportaçêo do banco → `importar-json` (ou `importar-csv`) → `POST /rotina/execucao`. Tudo em um script de shell chamado pelo cron.
+**Estratégia.** Exportação do banco → `importar-json` (ou `importar-csv`) → `POST /rotina/execucao`. Tudo em um script de shell chamado pelo cron.
 
 ### Passo 1: exportar do banco
 
@@ -220,7 +220,7 @@ node importadores/importar-json.mjs /dados/catalogo.json --config mapas/catalogo
 
 ### Passo 3: criar a rotina no cérebro
 
-No agente do kit: `/rotina importar o catálogo do banco para fontes/ toda noite às 23h`. Ele adiciona a linha em "Rotinas ativas" com um ID (digamos `importar-catalogo`). Ou adicione à mêo:
+No agente do kit: `/rotina importar o catálogo do banco para fontes/ toda noite às 23h`. Ele adiciona a linha em "Rotinas ativas" com um ID (digamos `importar-catalogo`). Ou adicione à mão:
 
 ```
 | importar-catalogo | Importar catálogo para fontes/ | toda noite às 23h | agendado | novas notas em `fontes/` | remover do cron | 2026-09-07 |
@@ -241,7 +241,7 @@ set -a; source .env; set +a
 API="http://127.0.0.1:${CEREBRO_PORTA:-4650}"
 ID="importar-catalogo"
 
-registrar() {  # resultado, saída, observaçêo
+registrar() {  # resultado, saída, observação
   curl -sS -X POST -H "Authorization: Bearer $CEREBRO_TOKEN" -H 'Content-Type: application/json' \
     "$API/rotina/execucao" \
     -d "$(node -e 'console.log(JSON.stringify({id: process.argv[1], resultado: process.argv[2], saida: process.argv[3], observacao: process.argv[4]}))' "$ID" "$1" "$2" "${3:-}")" > /dev/null
@@ -249,14 +249,14 @@ registrar() {  # resultado, saída, observaçêo
 
 # 1. exportar do banco
 if ! psql "$DATABASE_URL" -At -c "select coalesce(json_agg(p), '[]') from (select sku, nome, descricao, categoria, preco, atualizado_em from produtos) p" > /dados/catalogo.json; then
-  registrar falhou "—" "exportaçêo do banco falhou"; exit 1
+  registrar falhou "—" "exportação do banco falhou"; exit 1
 fi
 
 # 2. importar para fontes/ (idempotente)
 SAIDA="$(node importadores/importar-json.mjs /dados/catalogo.json --config mapas/catalogo.json 2>&1 | head -1)" || {
   registrar falhou "—" "$SAIDA"; exit 1; }
 
-# 3. registrar a execuçêo
+# 3. registrar a execução
 registrar ok "$SAIDA"
 echo "$SAIDA"
 ```
@@ -292,10 +292,10 @@ As fontes novas ficam em `fontes/` esperando. Quando quiser, no agente do kit: `
 `rotinas/registro.md` depois de três noites:
 
 ```
-| Data e hora | ID | Resultado | Saída produzida | Observaçêo |
+| Data e hora | ID | Resultado | Saída produzida | Observação |
 |---|---|---|---|---|
 | 2026-09-09 23:00 | importar-catalogo | ok | criados: 2 · pulados (já existiam): 340 | — |
-| 2026-09-08 23:00 | importar-catalogo | falhou | — | exportaçêo do banco falhou |
+| 2026-09-08 23:00 | importar-catalogo | falhou | — | exportação do banco falhou |
 | 2026-09-07 23:00 | importar-catalogo | ok | criados: 340 · pulados (já existiam): 0 | — |
 ```
 

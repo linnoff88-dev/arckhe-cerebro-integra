@@ -7,7 +7,7 @@ origem: notas pessoais
 
 Observações da semana sobre o tempo de resposta.
 
-- As perguntas mais comuns sêo sobre preço, prazo de entrega e disponibilidade.
+- As perguntas mais comuns são sobre preço, prazo de entrega e disponibilidade.
 - Oitenta por cento das perguntas poderiam ser respondidas por uma busca no catálogo.
-- O bot de Telegram hoje só manda avisos; nêo responde perguntas.
+- O bot de Telegram hoje só manda avisos; não responde perguntas.
 - Ideia: ligar o bot ao segundo cérebro para responder busca e prioridades.

@@ -8,8 +8,8 @@ Consultoria para pequenas empresas. Cliente principal: [[empresa-x]], um catálo
 
 ## O que entrego
 
-- Organizaçêo de processos e catálogo.
-- Automaçêo de atendimento (respostas rápidas, triagem).
+- Organização de processos e catálogo.
+- Automação de atendimento (respostas rápidas, triagem).
 - Relatórios mensais de vendas.
 
 ## Ferramentas do dia a dia

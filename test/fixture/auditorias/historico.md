@@ -1,6 +1,6 @@
 # Histórico de auditorias
 
-Evoluçêo das notas por pilar. Mais recente no topo.
+Evolução das notas por pilar. Mais recente no topo.
 
 | Data | Contexto | Conexões | Capacidades | Cadência | Relatório |
 |---|---|---|---|---|---|

@@ -1,9 +1,9 @@
 ---
 tipo: fonte
 data: 2026-08-18
-origem: transcriçêo de reuniêo
+origem: transcrição de reunião
 ---
-# Reuniêo de kickoff da fase 2
+# Reunião de kickoff da fase 2
 
 Participantes: consultor, gerente da Empresa X.
 
@@ -21,4 +21,4 @@ Participantes: consultor, gerente da Empresa X.
 
 ## Pendências
 
-- Definir quem mantém a planilha depois da migraçêo.
+- Definir quem mantém a planilha depois da migração.
