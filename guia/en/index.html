@@ -2,23 +2,22 @@
 
 <html lang="en">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>cerebro-integra ê¢â¬â the second brain outside the terminal</title>
+<title>cerebro-integra — the second brain outside the terminal</title>
 <meta content="Integration kit for the second brain (astra-2cerebro) with Telegram, local HTTP API, JSON/CSV/folder importers, n8n, and voice. Node.js, no dependencies." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -47,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -76,7 +75,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -98,16 +97,15 @@
   td code{background:var(--bg2);padding:.1em .4em;border-radius:6px;font-size:.84em}
   .tabela{overflow-x:auto}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-cerebro-integra/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cerebro-integra/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cerebro-integra/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<link href="https://inematds.github.io/cerebro-integra/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cerebro-integra/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cerebro-integra/guia/es/" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸âÅ</span> cerebro-integra</a>
+<a class="brand" href="#top"><span class="emoji">🔌</span> cerebro-integra</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-cerebro-integra" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-cerebro-integra" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#oque">What it is</a>
@@ -115,20 +113,20 @@
 <a class="sec" href="#guia">User guide</a>
 <a class="sec" href="#exemplos">Examples</a>
 <a class="sec" href="#roadmap">Roadmap</a>
-<button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-cerebro-integra" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Toggle theme" class="tgl" id="themeToggle" title="Toggle theme">🌙</button>
+<a class="btn" href="https://github.com/inematds/cerebro-integra" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">Integration kit êÂ· astra-2cerebro</span>
+<span class="chip">Integration kit · astra-2cerebro</span>
 <h1>The second brain <span class="amb">outside the terminal</span></h1>
 <p class="lead">Connects your Markdown folder to a Telegram bot, a site via a local API, databases and spreadsheets, n8n, and voice. Node.js, zero dependencies.</p>
 <div class="cta">
 <a class="btn" href="#guia">Start the guide</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-cerebro-integra" rel="noopener" target="_blank">View on GitHub</a>
+<a class="btn ghost" href="https://github.com/inematds/cerebro-integra" rel="noopener" target="_blank">View on GitHub</a>
 </div>
 </div>
 <figure><img alt="A notes folder connected by beams of light to a phone, monitors, and a microphone" src="../assets/hero.jpg"/></figure>
@@ -137,27 +135,27 @@
 <section id="oque"><div class="wrap">
 <span class="chip">What it is</span>
 <h2>A bridge, built once, the right way</h2>
-<p class="sub">The brain created by <a href="https://github.com/linnoff88-dev/astra-2cerebro" rel="noopener" target="_blank">astra-2cerebro</a> works very well in the terminal. But the question comes in through Telegram, the site needs the catalog in the wiki, and the database generates records every night. cerebro-integra is the layer that translates each channel into safe reads and writes to the brain's files.</p>
+<p class="sub">The brain created by <a href="https://github.com/inematds/astra-2cerebro" rel="noopener" target="_blank">astra-2cerebro</a> works very well in the terminal. But the question comes in through Telegram, the site needs the catalog in the wiki, and the database generates records every night. cerebro-integra is the layer that translates each channel into safe reads and writes to the brain's files.</p>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸âÅ Five adapters</h3><p>Local HTTP API, Telegram bot, importers (JSON, CSV, folder, wiki export), n8n workflow, and voice bridge. They all communicate with a single core, <code>lib/cerebro.mjs</code>.</p></div>
-<div class="card"><h3>ê°Å¸ââ Secure by default</h3><p>API only on <code>127.0.0.1</code>, optional token, writing disabled until you turn it on, Telegram chats on an allowlist, path traversal blocked, token never printed.</p></div>
-<div class="card"><h3>ê°Å¸âÂ¦ Zero dependencies</h3><p>Only <code>node:http</code>, <code>fetch</code> e <code>fs</code>. Without <code>npm install</code>. Clone, copy the <code>.env</code>, runs. 73 tests with <code>node --test</code>.</p></div>
+<div class="card"><h3>🔌 Five adapters</h3><p>Local HTTP API, Telegram bot, importers (JSON, CSV, folder, wiki export), n8n workflow, and voice bridge. They all communicate with a single core, <code>lib/cerebro.mjs</code>.</p></div>
+<div class="card"><h3>🔒 Secure by default</h3><p>API only on <code>127.0.0.1</code>, optional token, writing disabled until you turn it on, Telegram chats on an allowlist, path traversal blocked, token never printed.</p></div>
+<div class="card"><h3>📦 Zero dependencies</h3><p>Only <code>node:http</code>, <code>fetch</code> e <code>fs</code>. Without <code>npm install</code>. Clone, copy the <code>.env</code>, runs. 73 tests with <code>node --test</code>.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">How it works</span>
-<h2>Channel ê¢â â adapter ê¢â â core ê¢â â .md files</h2>
+<h2>Channel → adapter → core → .md files</h2>
 <p class="sub">No adapter touches files directly. The core knows where everything lives in the brain (<code>fontes/</code>, <code>decisoes/registro.md</code>, <code>rotinas/registro.md</code>, <code>wiki/</code>) and only writes by appending: nothing is overwritten.</p>
 <div class="flow">
-<span>Telegram / site / cron / n8n / voice</span><span class="arr">ê¢â â</span>
-<span>adapter</span><span class="arr">ê¢â â</span>
-<span>lib/cerebro.mjs</span><span class="arr">ê¢â â</span>
+<span>Telegram / site / cron / n8n / voice</span><span class="arr">→</span>
+<span>adapter</span><span class="arr">→</span>
+<span>lib/cerebro.mjs</span><span class="arr">→</span>
 <span>contexto/ wiki/ fontes/ decisoes/ rotinas/</span>
 </div>
 <div class="grid g3" style="margin-top:28px">
-<div class="card"><h3>ê°Å¸ââ Reading</h3><p><code>GET /buscar</code>, <code>/contexto</code>, <code>/prioridades</code>, <code>/pagina</code>, <code>/projetos</code>, <code>/conexoes</code>. Accent-insensitive search, all terms required, title bonus.</p></div>
-<div class="card"><h3>ê¢ÅÂê¯Â¸Â Writing (opt-in)</h3><p><code>POST /decisao</code>, <code>/fonte</code>, <code>/rotina/execucao</code> and the commands <code>/decisao</code>, <code>/fonte</code>, <code>/rotina</code> from the bot. Only with <code>CEREBRO_ESCRITA=1</code>.</p></div>
-<div class="card"><h3>ê°Å¸âÂ Idempotent import</h3><p>One note per item in <code>fontes/AAAA-MM-DD-slug.md</code>. Deterministic name: running it every night doesn't create duplicates. Date comes from the item or the file, never from "today".</p></div>
+<div class="card"><h3>📖 Reading</h3><p><code>GET /buscar</code>, <code>/contexto</code>, <code>/prioridades</code>, <code>/pagina</code>, <code>/projetos</code>, <code>/conexoes</code>. Accent-insensitive search, all terms required, title bonus.</p></div>
+<div class="card"><h3>✍️ Writing (opt-in)</h3><p><code>POST /decisao</code>, <code>/fonte</code>, <code>/rotina/execucao</code> and the commands <code>/decisao</code>, <code>/fonte</code>, <code>/rotina</code> from the bot. Only with <code>CEREBRO_ESCRITA=1</code>.</p></div>
+<div class="card"><h3>🔁 Idempotent import</h3><p>One note per item in <code>fontes/AAAA-MM-DD-slug.md</code>. Deterministic name: running it every night doesn't create duplicates. Date comes from the item or the file, never from "today".</p></div>
 </div>
 </div></section>
 <section id="pre"><div class="wrap">
@@ -167,19 +165,19 @@
 <div class="grid g3">
 <div class="card"><h3>Node.js 20+</h3><p>If you use Claude Code or Codex, you already have it.</p><pre><span class="k">node</span> --version   <span class="c"># v20 or higher</span></pre></div>
 <div class="card"><h3>One brain</h3><p>Folder with <code>AGENTS.md</code>/<code>CLAUDE.md</code>, <code>contexto/</code> e <code>fontes/</code>, created by astra-2cerebro. To try it, <code>test/fixture/</code> is a minimal brain.</p><pre><span class="k">ls</span> ~/meu-cerebro   <span class="c"># AGENTS.md context/ sources/ wiki/ ...</span></pre></div>
-<div class="card"><h3>Bot token (optional)</h3><p>On Telegram, <code>@BotFather</code> ê¢â â <code>/newbot</code>. Store the token in <code>.env</code>. Find your chat ID with <code>getUpdates</code>.</p><pre><span class="c"># .env</span>
+<div class="card"><h3>Bot token (optional)</h3><p>On Telegram, <code>@BotFather</code> → <code>/newbot</code>. Store the token in <code>.env</code>. Find your chat ID with <code>getUpdates</code>.</p><pre><span class="c"># .env</span>
 TELEGRAM_TOKEN=<span class="s">123456:ABC...</span>
 TELEGRAM_CHATS=<span class="s">123456789</span></pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">User guide êÂ· step by step</span>
+<span class="chip">User guide · step by step</span>
 <h2>From clone to first integration</h2>
 <p class="sub">All commands are real and available in the repository. The full documentation (API route by route, Telegram, importers, n8n, voice, security, and three recipes) is in <code>docs/</code>.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Clone and point it to the brain</h3>
 <p>Without <code>npm install</code>. O <code>.env</code> is read from the current folder without overwriting variables that are already set.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-cerebro-integra.git</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/cerebro-integra.git</span>
 <span class="k">cd</span> cerebro-integra
 <span class="k">cp</span> .env.exemplo .env      <span class="c"># edit CEREBRO_DIR=/caminho/para/meu-cerebro</span>
 <span class="k">npm test</span>                  <span class="c"># 73 tests, uses a copy of test/fixture/, doesn't touch your brain</span></pre>
@@ -190,7 +188,7 @@ TELEGRAM_CHATS=<span class="s">123456789</span></pre></div>
 <pre><span class="k">npm run api</span>
 <span class="c"># [api] brain: /home/usuario/meu-cerebro</span>
 <span class="c"># [api] listening at http://127.0.0.1:4650</span>
-<span class="c"># [api] token: required êÂ· writing: off êÂ· cors: off</span>
+<span class="c"># [api] token: required · writing: off · cors: off</span>
 
 <span class="k">curl</span> <span class="s">'http://127.0.0.1:4650/buscar?q=catalogo&amp;limite=3'</span> -H <span class="s">"Authorization: Bearer $CEREBRO_TOKEN"</span>
 <span class="k">curl</span> <span class="s">http://127.0.0.1:4650/prioridades</span> -H <span class="s">"Authorization: Bearer $CEREBRO_TOKEN"</span></pre>
@@ -202,20 +200,20 @@ TELEGRAM_CHATS=<span class="s">123456789</span></pre></div>
 
 <span class="k">curl</span> -X POST <span class="s">http://127.0.0.1:4650/decisao</span> -H <span class="s">"Authorization: Bearer $CEREBRO_TOKEN"</span> \
   -H <span class="s">'Content-Type: application/json'</span> \
-  -d <span class="s">'{"titulo":"Usar a API no site","decisao":"O site consulta /buscar.","porque":"Uma fonte sêÂ³."}'</span>
-<span class="c"># ê¢â â appends "## 2026-09-07: Use the API on the site" to decisoes/registro.md</span></pre>
+  -d <span class="s">'{"titulo":"Usar a API no site","decisao":"O site consulta /buscar.","porque":"Uma fonte só."}'</span>
+<span class="c"># → appends "## 2026-09-07: Use the API on the site" to decisoes/registro.md</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
 <h3>Start the Telegram bot</h3>
 <p>Long polling: no open port, no HTTPS. Only responds to chats in <code>TELEGRAM_CHATS</code>; without the list, it won't start.</p>
 <pre><span class="k">npm run bot</span>
-<span class="c"># [bot] @meu_cerebro_bot êÂ· brain: /home/usuario/meu-cerebro</span>
-<span class="c"># [bot] allowed chats: 1 êÂ· writing: off êÂ· reply: search</span>
+<span class="c"># [bot] @meu_cerebro_bot · brain: /home/usuario/meu-cerebro</span>
+<span class="c"># [bot] allowed chats: 1 · writing: off · reply: search</span>
 
 <span class="c"># in chat:</span>
-/buscar catêÂ¡logo prazo
+/buscar catálogo prazo
 /prioridades
-/decisao Usar API | O site consulta a API | Uma fonte sêÂ³
+/decisao Usar API | O site consulta a API | Uma fonte só
 /rotina importar-catalogo ok 12 notas
 <span class="c"># forwarding any message to the bot saves a note in sources/</span></pre>
 </div></div>
@@ -234,7 +232,7 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
 
 <span class="k">node</span> importadores/importar-json.mjs catalogo.json --config mapas/catalogo.json --simular
 <span class="k">node</span> importadores/importar-json.mjs catalogo.json --config mapas/catalogo.json
-<span class="c"># created: 340 êÂ· skipped (already existed): 0</span>
+<span class="c"># created: 340 · skipped (already existed): 0</span>
 <span class="k">node</span> importadores/importar-csv.mjs produtos.csv --config mapas/catalogo.json
 <span class="k">node</span> importadores/importar-pasta.mjs ~/Documentos/notas --prefixo notas</pre>
 </div></div>
@@ -242,12 +240,12 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
 <h3>Export the wiki to the site</h3>
 <p>A JSON file with pages, frontmatter, and links <code>[[slug]]</code>, broken links, and orphan pages. Useful for external search, a static site, or a dashboard.</p>
 <pre><span class="k">node</span> importadores/exportar-wiki.mjs --saida wiki.json
-<span class="c"># exported: 4 pages, 8 links ê¢â â wiki.json</span></pre>
+<span class="c"># exported: 4 pages, 8 links → wiki.json</span></pre>
 </div></div>
 <div class="step"><div class="b">8</div><div>
 <h3>n8n and voice</h3>
-<p>Import <code>n8n/fluxo-exemplo.json</code> (webhook ê¢â â <code>/buscar</code> ê¢â â reply; token via <code>$env</code>). Voice is a bridge via environment variables, with <code>--texto</code> to test without a microphone.</p>
-<pre><span class="k">TTS_CMD=</span><span class="s">'espeak-ng -v pt-br --stdin'</span> voz/voz.sh --texto <span class="s">"o que sabemos sobre o catêÂ¡logo"</span>
+<p>Import <code>n8n/fluxo-exemplo.json</code> (webhook → <code>/buscar</code> → reply; token via <code>$env</code>). Voice is a bridge via environment variables, with <code>--texto</code> to test without a microphone.</p>
+<pre><span class="k">TTS_CMD=</span><span class="s">'espeak-ng -v pt-br --stdin'</span> voz/voz.sh --texto <span class="s">"o que sabemos sobre o catálogo"</span>
 <span class="c"># [voice] question: what do we know about the catalog</span>
 <span class="c"># Found 3 results. 1. Phase 2 kickoff meeting. ...</span>
 
@@ -255,9 +253,9 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
 </div></div>
 <div class="step"><div class="b">9</div><div>
 <h3>Nightly routine with evidence</h3>
-<p>Cron ê¢â â importer ê¢â â <code>POST /rotina/execucao</code>. The entry goes at the top of "Execution log" in <code>rotinas/registro.md</code>: that's what the <code>/auditar</code> the kit searches. Full recipe in <code>docs/receitas.md</code>.</p>
+<p>Cron → importer → <code>POST /rotina/execucao</code>. The entry goes at the top of "Execution log" in <code>rotinas/registro.md</code>: that's what the <code>/auditar</code> the kit searches. Full recipe in <code>docs/receitas.md</code>.</p>
 <pre><span class="c"># crontab</span>
-0 23 * * * /home/usuario/arckhe-cerebro-integra/rotinas/importar-catalogo.sh &gt;&gt; ~/logs/importar.log 2&gt;&amp;1
+0 23 * * * /home/usuario/cerebro-integra/rotinas/importar-catalogo.sh &gt;&gt; ~/logs/importar.log 2&gt;&amp;1
 
 <span class="c"># at the end of the script:</span>
 <span class="k">curl</span> -X POST <span class="s">http://127.0.0.1:4650/rotina/execucao</span> -H <span class="s">"Authorization: Bearer $CEREBRO_TOKEN"</span> \
@@ -276,10 +274,10 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
   <span class="s">"resultados"</span>: [
     { <span class="s">"caminho"</span>: <span class="s">"contexto/sobre-o-trabalho.md"</span>,
       <span class="s">"titulo"</span>: <span class="s">"Sobre o trabalho"</span>, <span class="s">"pontos"</span>: 4,
-      <span class="s">"trecho"</span>: <span class="s">"...um catêÂ¡logo de produtos artesanais..."</span> },
+      <span class="s">"trecho"</span>: <span class="s">"...um catálogo de produtos artesanais..."</span> },
     { <span class="s">"caminho"</span>: <span class="s">"fontes/2026-08-18-reuniao-kickoff-fase-2.md"</span>,
-      <span class="s">"titulo"</span>: <span class="s">"ReuniêÂ£o de kickoff da fase 2"</span>, <span class="s">"pontos"</span>: 4,
-      <span class="s">"trecho"</span>: <span class="s">"...cobre o catêÂ¡logo de produtos..."</span> }
+      <span class="s">"titulo"</span>: <span class="s">"Reunião de kickoff da fase 2"</span>, <span class="s">"pontos"</span>: 4,
+      <span class="s">"trecho"</span>: <span class="s">"...cobre o catálogo de produtos..."</span> }
   ]
 }</pre></div>
 <div class="card"><h3>Bot: /prioridades and /rotina</h3>
@@ -290,7 +288,7 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
       3. Reduce customer response time to less than one business day.
 
 <span class="c">you:</span> /rotina importar-catalogo ok 12 notas novas
-<span class="c">bot:</span>  Execution recorded: importar-catalogo êÂ· ok êÂ· 2026-09-07 23:00
+<span class="c">bot:</span>  Execution recorded: importar-catalogo · ok · 2026-09-07 23:00
 
 <span class="c">you:</span> /decisao a | b
 <span class="c">bot:</span>  Writing is disabled. Start the bot with CEREBRO_ESCRITA=1 to record.</pre></div>
@@ -299,11 +297,11 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
 <table>
 <tr><th>Route</th><th>Does</th><th>Requires</th></tr>
 <tr><td><code>GET /saude</code></td><td>version, brain, flags, route list</td><td>none (open for monitoring)</td></tr>
-<tr><td><code>GET /contexto</code> êÂ· <code>/prioridades</code></td><td>about-me, work, priorities, route map</td><td>token, if configured</td></tr>
+<tr><td><code>GET /contexto</code> · <code>/prioridades</code></td><td>about-me, work, priorities, route map</td><td>token, if configured</td></tr>
 <tr><td><code>GET /buscar?q=&amp;limite=&amp;pasta=</code></td><td>searches all .md/.txt files</td><td>token</td></tr>
 <tr><td><code>GET /pagina?caminho=</code></td><td>one file, with frontmatter; blocks traversal</td><td>token</td></tr>
-<tr><td><code>GET /projetos</code> êÂ· <code>/conexoes</code> êÂ· <code>/rotinas</code></td><td>kit tables as JSON</td><td>token</td></tr>
-<tr><td><code>POST /decisao</code> êÂ· <code>/fonte</code> êÂ· <code>/rotina/execucao</code></td><td>attaches to decisoes/, fontes/, rotinas/</td><td>token + <code>CEREBRO_ESCRITA=1</code></td></tr>
+<tr><td><code>GET /projetos</code> · <code>/conexoes</code> · <code>/rotinas</code></td><td>kit tables as JSON</td><td>token</td></tr>
+<tr><td><code>POST /decisao</code> · <code>/fonte</code> · <code>/rotina/execucao</code></td><td>attaches to decisoes/, fontes/, rotinas/</td><td>token + <code>CEREBRO_ESCRITA=1</code></td></tr>
 </table>
 </div>
 </div></section>
@@ -318,20 +316,20 @@ RESPONDER_CMD=<span class="s">claude -p</span>     <span class="c"># runs in CER
 </div></section>
 <footer>
 <div class="wrap">
-<div class="pill">Node.js 20+</div><div class="pill">ESM êÂ· zero dependencies</div><div class="pill">node --test</div><div class="pill">Telegram Bot API</div><div class="pill">n8n</div>
-<p style="margin-top:18px">cerebro-integra êÂ· MIT êÂ· built on <a href="https://github.com/linnoff88-dev/astra-2cerebro">astra-2cerebro</a> êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-cerebro-integra">linnoff88-dev/cerebro-integra</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<div class="pill">Node.js 20+</div><div class="pill">ESM · zero dependencies</div><div class="pill">node --test</div><div class="pill">Telegram Bot API</div><div class="pill">n8n</div>
+<p style="margin-top:18px">cerebro-integra · MIT · built on <a href="https://github.com/inematds/astra-2cerebro">astra-2cerebro</a> ·
+      <a href="https://github.com/inematds/cerebro-integra">linnoff88-dev/cerebro-integra</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-cerebro-integra">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='cerebro-integra-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();

@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**Kit de integração do segundo cérebro.** Liga uma pasta de Markdown criada pelo [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro) aos sistemas que você já tem: um bot de Telegram, um site ou app (API HTTP local), bancos e catálogos (importadores), automações (n8n) e voz.
+**Kit de integração do segundo cérebro.** Liga uma pasta de Markdown criada pelo [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) aos sistemas que você já tem: um bot de Telegram, um site ou app (API HTTP local), bancos e catálogos (importadores), automações (n8n) e voz.
 
 Node.js 20 ou superior. **Zero dependências npm.** Tudo em português do Brasil.
 
@@ -179,6 +179,6 @@ O que cobrem: núcleo (busca sem acento, leitura com bloqueio de traversal por `
 
 ## Créditos e licença
 
-Construído sobre o [astra-2cerebro](https://github.com/linnoff88-dev/astra-2cerebro), o kit de segundo cérebro em Markdown para Claude Code e Codex. Este projeto reaproveita a estrutura de pastas e as convenções de arquivo do kit; nada mais.
+Construído sobre o [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro), o kit de segundo cérebro em Markdown para Claude Code e Codex. Este projeto reaproveita a estrutura de pastas e as convenções de arquivo do kit; nada mais.
 
 MIT. Copyright (c) 2026 linnoff88-dev.
