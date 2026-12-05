@@ -54,7 +54,7 @@ Without a bridge, each of these integrations becomes an improvised script that r
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/cerebro-integra/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-cerebro-integra/guia/en/**
 
 ## Install in 1 minute
 

@@ -55,7 +55,7 @@ Sin un puente, cada una de estas integraciones se convierte en un script improvi
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/cerebro-integra/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cerebro-integra/guia/es/**
 
 ## Instalación en 1 minuto
 
