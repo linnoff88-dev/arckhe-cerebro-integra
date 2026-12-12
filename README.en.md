@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**Second brain integration kit.** Connects a Markdown folder created by [astra-2cerebro](https://github.com/inematds/astra-2cerebro) to the systems you already use: a Telegram bot, a website or app (local HTTP API), databases and catalogs (importers), automations (n8n), and voice.
+**Second brain integration kit.** Connects a Markdown folder created by [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) to the systems you already use: a Telegram bot, a website or app (local HTTP API), databases and catalogs (importers), automations (n8n), and voice.
 
 Node.js 20 or higher. **Zero npm dependencies.** Everything is in Brazilian Portuguese.
 
@@ -59,7 +59,7 @@ Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/a
 ## Install in 1 minute
 
 ```bash
-git clone https://github.com/inematds/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git
 cd cerebro-integra
 cp .env.exemplo .env          # edit CEREBRO_DIR to point to your brain
 npm test                      # optional: checks that everything works here
@@ -177,6 +177,6 @@ What they cover: core (accent-insensitive search, reading with traversal protect
 
 ## Credits and license
 
-Built on [astra-2cerebro](https://github.com/inematds/astra-2cerebro), the Markdown second brain kit for Claude Code and Codex. This project reuses the kit’s folder structure and file conventions; nothing else.
+Built on [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro), the Markdown second brain kit for Claude Code and Codex. This project reuses the kit’s folder structure and file conventions; nothing else.
 
 MIT. Copyright (c) 2026 linnoff88-dev.

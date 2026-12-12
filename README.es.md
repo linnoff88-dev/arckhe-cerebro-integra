@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**Kit de integración del segundo cerebro.** Conecta una carpeta de Markdown creada por [astra-2cerebro](https://github.com/inematds/astra-2cerebro) con los sistemas que ya tienes: un bot de Telegram, un sitio o una app (API HTTP local), bases de datos y catálogos (importadores), automatizaciones (n8n) y voz.
+**Kit de integración del segundo cerebro.** Conecta una carpeta de Markdown creada por [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro) con los sistemas que ya tienes: un bot de Telegram, un sitio o una app (API HTTP local), bases de datos y catálogos (importadores), automatizaciones (n8n) y voz.
 
 Node.js 20 o superior. **Cero dependencias npm.** Todo en portugués de Brasil.
 
@@ -60,7 +60,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe
 ## Instalación en 1 minuto
 
 ```bash
-git clone https://github.com/inematds/cerebro-integra.git
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-integra.git
 cd cerebro-integra
 cp .env.exemplo .env          # edite CEREBRO_DIR apontando para o seu cérebro
 npm test                      # opcional: confere que tudo funciona aqui
@@ -178,6 +178,6 @@ Qué cubren: núcleo (búsqueda sin acentos, lectura con bloqueo de traversal po
 
 ## Créditos y licencia
 
-Construido sobre [astra-2cerebro](https://github.com/inematds/astra-2cerebro), el kit de segundo cerebro en Markdown para Claude Code y Codex. Este proyecto reutiliza la estructura de carpetas y las convenciones de archivos del kit; nada más.
+Construido sobre [astra-2cerebro](https://github.com/linnoff88-dev/arckhe-astra-2cerebro), el kit de segundo cerebro en Markdown para Claude Code y Codex. Este proyecto reutiliza la estructura de carpetas y las convenciones de archivos del kit; nada más.
 
 MIT. Copyright (c) 2026 linnoff88-dev.
